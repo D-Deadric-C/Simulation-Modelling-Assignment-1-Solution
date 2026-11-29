@@ -1,6 +1,27 @@
-Name:Ankush Gautam 
-Roll number:102316016
-Subject:Simulation & Modelling (Cloud Computing Elective)
-Year:4th 
-Batch:4Q17
-This repository contains the solution of Assignment-1 of Simulation &amp; Modelling elective subject in the pdf format.
+# Simulation & Modelling – Assignment 1
+
+This repository contains the solution to **Assignment 1** of the **Simulation & Modelling (Cloud Computing Elective)** subject. The assignment solution is provided in PDF format.
+
+## Student Details
+
+| Field | Details |
+|---|---|
+| **Name** | Ankush Gautam |
+| **Roll Number** | 102316016 |
+| **Subject** | Simulation & Modelling |
+| **Elective** | Cloud Computing |
+| **Year** | 4th Year |
+| **Batch** | 4Q17 |
+
+## Repository Contents
+
+- `Assignment-1.pdf` – Complete solution to Assignment 1 in PDF format.
+
+## Purpose
+
+This repository is maintained for academic purposes and contains the submitted work for Assignment 1 of the Simulation & Modelling elective course.
+
+---
+
+**Submitted by:** Ankush Gautam  
+**Roll Number:** 102316016
